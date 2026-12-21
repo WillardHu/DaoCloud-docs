@@ -646,7 +646,7 @@ nav:
               - 投资回收周期测算: tf/copilot/investment-payback.md
               - 兼容性: tf/copilot/compatibility.md
           - 费用中心:
-              - tf/leopard/index.md
+              - 概览: tf/leopard/index.md
               - 收支明细: tf/leopard/transactions.md
               - 订单管理: tf/leopard/orders.md
               - 账单管理:

@@ -643,7 +643,7 @@ nav:
               - Investment Payback Calculation: tf/copilot/investment-payback.md
               - Compatibility: tf/copilot/compatibility.md
           - Billing Center:
-              - tf/leopard/index.md
+              - Overview: tf/leopard/index.md
               - Transactions: tf/leopard/transactions.md
               - Orders: tf/leopard/orders.md
               - Bills:
@@ -654,6 +654,7 @@ nav:
               - Credit Limit: tf/leopard/credit_limit.md
               - Activity Center: tf/leopard/activitycenter.md
               - Rollback Guide: tf/leopard/rollback.md
+              - Release Notes: tf/leopard/release-notes.md
       - OAM:
           - Insight:
               - tf/insight/intro/index.md
