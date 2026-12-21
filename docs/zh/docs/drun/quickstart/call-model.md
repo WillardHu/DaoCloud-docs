@@ -44,7 +44,7 @@ hide:
 ## 通过 API 调用
 
 d.run AI 操作系统提供 OpenAI 兼容接口。调用自己部署的模型服务时，Endpoint 为模型服务所在区域地址（如 `sh-02.d.run`）；
-调用 MaaS by Token 共享模型时，Endpoint 为 `chat.d.run`。
+调用 by Token 共享模型服务时，Endpoint 为 `chat.d.run`。
 
 使用 curl 验证：
 

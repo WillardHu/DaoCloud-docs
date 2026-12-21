@@ -23,7 +23,7 @@
 
 ## 从 v0.16.0 / v0.17.1 升级到 v0.18.3 {#upgrade-to-v0183}
 
-Hydra 从 v0.18.3 开始，MaaS 启停状态、集群和 Workspace 可见范围统一以 Knoway `ModelRoute` CR 为准。
+Hydra 从 v0.18.3 开始，模型服务启停状态、集群和 Workspace 可见范围统一以 Knoway `ModelRoute` CR 为准。
 旧数据库字段暂时保留，仅作为升级迁移源。
 
 升级 `hydra-agent` 会自动升级 Knoway。Knoway 是 `hydra-agent` Chart 的子 Chart，默认 `knoway.enabled=true`，无需单独升级。
@@ -31,7 +31,7 @@ Hydra 从 v0.18.3 开始，MaaS 启停状态、集群和 Workspace 可见范围�
 !!! warning
 
     必须按以下顺序执行：先备份数据库和 `ModelRoute`，再升级所有工作集群的 `hydra-agent`（由其自动升级 Knoway），
-    然后升级全局服务集群的 Hydra，最后检查 MaaS 迁移结果。
+    然后升级全局服务集群的 Hydra，最后检查模型服务迁移结果。
 
     如果环境配置了 `knoway.enabled=false`，或 Knoway 由独立 Helm Release 管理，必须先单独升级 Knoway，再升级全局服务集群的 Hydra。
 
@@ -43,7 +43,7 @@ Hydra 从 v0.18.3 开始，MaaS 启停状态、集群和 Workspace 可见范围�
 本节适用于：
 
 - 从 v0.17.1 升级到 v0.18.3
-- 从 v0.16.0（未执行 MaaS 数据表迁移）直升到 v0.18.3
+- 从 v0.16.0（未执行 模型服务数据表迁移）直升到 v0.18.3
 
 | 起始版本 | 自动使用的迁移源 | 迁移结果 |
 | -------- | ---------------- | -------- |
@@ -104,7 +104,7 @@ kubectl explain modelroute.spec.metadata.visibleWorkspaces --api-version=llm.kno
 
 所有工作集群 hydra-agent 升级完成后，在全局服务集群的 **Helm 应用** 页面升级 Hydra。
 
-升级期间观察 MaaS 迁移 Job：
+升级期间观察模型服务迁移 Job：
 
 ```bash
 kubectl -n hydra-system get job,pod -l app=hydra-maas-migrate -w
@@ -127,8 +127,8 @@ kubectl -n hydra-system logs job/hydra-maas-migrate -f
 | 日志或现象 | 处理方式 |
 | ---------- | -------- |
 | `ModelRoute` CRD 缺少 `enabled` 或可见范围字段 | 对报错的工作集群重新升级 hydra-agent，确认 Knoway 自动升级成功 |
-| 存在旧 MaaS 数据，但 Clusterpedia 查不到 `ModelRoute` | 检查 Clusterpedia 同步、权限和网络 |
-| 启用的 MaaS 数据没有对应 `ModelRoute` | 恢复对应 CR；或经业务确认后先在旧版本禁用该模型 |
+| 存在旧模型服务数据，但 Clusterpedia 查不到 `ModelRoute` | 检查 Clusterpedia 同步、权限和网络 |
+| 启用的模型服务数据没有对应 `ModelRoute` | 恢复对应 CR；或经业务确认后先在旧版本禁用该模型 |
 | DB 与 CR 状态不一致 | 迁移默认以 CR 为准，按迁移告警核对业务期望 |
 | NodePort 被其他 Service 占用 | 调整真实冲突的 Service 或 hydra-agent 端口 |
 | 迁移 Job 超时或失败 | 保存日志，修复 DB、Clusterpedia 或集群连接后重新执行升级 |
@@ -140,18 +140,18 @@ kubectl -n hydra-system logs job/hydra-maas-migrate -f
 ### 升级后验收
 
 - 全局服务集群 Hydra、所有 hydra-agent 和 Knoway Pod Ready
-- MaaS 模型数量与升级前一致
-- MaaS 列表分页的 items、pageSize 和总数正常
+- 模型数量与升级前一致
+- 模型服务列表分页的 items、pageSize 和总数正常
 - 原启用模型仍可用，原禁用模型仍保持禁用
 - v0.17.1 的 Workspace 可见范围保持不变
-- v0.16.0 迁移的 MaaS 模型默认对所有 Workspace 可见
-- MaaS API Key、智能路由和公共端点调用正常
+- v0.16.0 迁移的模型默认对所有 Workspace 可见
+- 模型服务 API Key、智能路由和公共端点调用正常
 - 迁移日志没有未处理的 error，warning 已逐条确认
 
 ## 从 v0.16.0（或更低版本）升级到 v0.17.1 {#upgrade-to-v0171}
 
-Hydra 从 v0.17.1 开始，将原先混在 `model` 表中的模型元数据与 MaaS 相关数据解耦：
-新增 `maas_model` 表存储 MaaS 信息，`model` 表中的 MaaS 字段在迁移完成后将逐步废弃。
+Hydra 从 v0.17.1 开始，将原先混在 `model` 表中的模型元数据与模型服务相关数据解耦：
+新增 `maas_model` 表存储模型服务信息，`model` 表中的模型服务字段在迁移完成后将逐步废弃。
 为避免升级过程中模型元数据丢失，升级前请先完成下述数据表迁移。
 
 !!! warning

@@ -1,10 +1,10 @@
 # 五步部署 DeepSeek 多模态模型
 
-本文介绍如何在算力云模块通过容器实例直接使用 DeepSeek，以及通过 Jupyter、VSCode、SSH 进行算法二次开发使用。
+本文介绍如何在算力管理平台模块通过容器实例直接使用 DeepSeek，以及通过 Jupyter、VSCode、SSH 进行算法二次开发使用。
 
 !!! note
 
-    算力云上线的 DeepSeek-ai/Janus-Pro-7B-ComfyUI WebUI 版文生图模型，
+    算力管理平台上线的 DeepSeek-ai/Janus-Pro-7B-ComfyUI WebUI 版文生图模型，
     支持 Multimodal Understanding 和 Text-to-Image Generation 两种服务，
     部署后可通过 **10002 端口** 直接访问并使用。
 
@@ -15,7 +15,7 @@
 
 ## 创建 DeepSeek 实例
 
-1. 登录 d.run 平台，选择 **算力云** 进入 **算力市场** 。在算力市场页面中选择算力规格，点击 **立即购买** ，进入创建容器实例页面。
+1. 登录 d.run 平台，选择 **算力管理平台** 进入 **算力市场** 。在算力市场页面中选择算力规格，点击 **立即购买** ，进入创建容器实例页面。
 
     !!! tip
 

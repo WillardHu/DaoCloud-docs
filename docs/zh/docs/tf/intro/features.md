@@ -49,7 +49,7 @@ hide:
 | | | [API Key 管理](../hydra/apikey.md) | 创建和管理调用密钥，控制应用对模型服务的访问权限 |
 | | | [用量统计](../hydra/usage.md) | 按模型、API Key 和时间查看调用与 Token 消耗，了解各应用的使用情况，为预算管理和应用调整提供依据 |
 | | [服务管理与 Token 治理](../hydra/intro/index.md) | [模型上下架](../hydra/models/model-manage.md) | 支持模型导入、创建、发布和下线，管理向用户开放的模型目录 |
-| | | [MaaS 服务接入](../hydra/oam/maas.md) | 接入自建服务或上游模型 API，由平台统一向用户提供调用入口 |
+| | | [模型服务接入](../hydra/oam/maas.md) | 接入自建服务或上游模型 API，由平台统一向用户提供调用入口 |
 | | | [智能路由](../hydra/oam/auto-route.md) | 通过路由、负载均衡和备用路径分配请求，提高服务可用性 |
 | | | 调用限流 | 支持全局、租户和 API Key 等层级的流量限制，减少突发请求对共享服务的影响 |
 | | | [内容安全](../hydra/oam/security-policy.md) | 通过敏感词检测、正则匹配、接入安全模型等内容策略，管理模型调用中的内容风险 |
@@ -59,7 +59,7 @@ hide:
 | | | 优选模板库 | 围绕 vLLM、SGLang 及 LLM\-D、Dynamo 等主流推理引擎分布式编排框架，提供丰富的优选部署模板，缓解吞吐、显存及延迟瓶颈 |
 | | | 模型验收测试 | 上线前验证模型 API 兼容性、功能与性能，使优化结果同时满足模型效果和服务质量要求，作为上线服务标准 |
 | | | 服务观测 | 关联服务吞吐、P/D 队列、缓存命中、GPU 和网络指标，区分请求增长、计算不足、缓存及通信问题，为持续性模型性能优化与排障提供依据 |
-| | [算力云](../zestu/index.md) | [实例管理](../zestu/instance.md) | 根据 GPU 需求选择实例规格创建实例，按任务需要管理运行资源 |
+| | [算力管理平台](../zestu/index.md) | [实例管理](../zestu/instance.md) | 根据 GPU 需求选择实例规格创建实例，按任务需要管理运行资源 |
 | | | [开发访问](../zestu/instance/jupyter.md) | 通过 JupyterLab、SSH 或 VS Code 访问实例，进行代码调试、算法实验和服务部署 |
 | | | [付费方式](../zestu/instance-prepaid.md) | 支持按量付费或包年包月，分别满足短期实验和长期运行需要 |
 | | [AI 应用](../dak/index.md) | [知识问答](../dak/user-guide/app-center/create-app.md) | 结合企业知识和对话上下文回答问题，支持回答评价与反馈 |

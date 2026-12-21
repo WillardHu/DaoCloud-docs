@@ -24,8 +24,10 @@
 
 - API Key：输入您的 API Key
 - API Host：
-    - MaaS 输入使用 `https://chat.d.run`
+
+    - 模型服务输入使用 `https://chat.d.run`
     - 独立部署的模型服务，查看模型实例详情，一般是 `https://<region>.d.run`
+
 - 配置自定义模型：如 `public/deepseek-r1`
 
 ![Bob Translate](../images/bobtranslate-3.png)

@@ -149,7 +149,7 @@ KubeCon 的 CFP 只认技术：展台可以买，顶级赞助商还能买到少�
 往上游：Kubernetes 侧有 Steering Committee（Paco Xu 2023 年当选、2025 年连任至 2027）、kubeadm 维护者、KWOK 创始人、Kubespray 维护者，以及 SIG Node / Scheduling / Storage / Docs 的一批 Reviewer 与 Approver，累计 6 人次拿到 Kubernetes 年度贡献者奖；CNCF 侧有 TAG Workloads Foundation Chair（Paco Xu）和 containerd 维护者。AI 方向这几年投入更重：
 
 - **vLLM**：上游的在线推理接口、请求解析、Pooling 性能这些模块，有 DaoCloud 的代码在里面。
-- **llm-d**：2026 年 3 月 12 日进入 CNCF Sandbox（公告在 KubeCon 欧洲站期间发出）。DaoCloud 在 ADOPTERS 名单中以 Contributor 身份在列（2025 年起），方向是 P/D 分离与 KV-Cache，用在 d.run MaaS 平台。
+- **llm-d**：2026 年 3 月 12 日进入 CNCF Sandbox（公告在 KubeCon 欧洲站期间发出）。DaoCloud 在 ADOPTERS 名单中以 Contributor 身份在列（2025 年起），方向是 P/D 分离与 KV-Cache，用在 d.run 模型服务平台。
 - **Dynamo**：v1.5.0 的 40 位外部贡献者里，DaoCloud 以 8 人排在首位；2026 年起 carlory 转向 Dynamo Operator。
 - **HAMi、Kueue、LWS、Karmada、KubeEdge、Spiderpool**：从 Reviewer、Approver 到维护者，覆盖调度、GPU 切分、多机推理、多集群一整条链。
 

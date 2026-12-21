@@ -64,7 +64,7 @@ Token 工厂是 DaoCloud 面向 AI 智算场景打造的一体化平台，围绕
         <span class="tf-arch-card-tip">推理加速与引擎管理</span>
       </a>
       <a class="tf-arch-card tf-arch-card--model" href="zestu/">
-        <span class="tf-arch-card-title">算力云</span>
+        <span class="tf-arch-card-title">算力管理平台</span>
         <span class="tf-arch-card-tip">异构算力纳管与调度</span>
       </a>
     </div>

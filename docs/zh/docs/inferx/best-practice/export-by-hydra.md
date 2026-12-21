@@ -2,7 +2,7 @@
 
 推理加速模型部署成功后，可以通过以下两种方式对外暴露并访问：
 
-- 在 Hydra 的 MaaS 模型管理页面中配置模型服务（推荐）
+- 在 Hydra 的模型管理页面中配置模型服务（推荐）
 - 在 Knoway 中通过 `LLMBackend` CRD 手动注册模型服务
 
 ## 前置条件
@@ -18,9 +18,9 @@
 | 模型 ID | 业务侧展示/调用时使用的模型标识 | `llm-d-modelservice.llm-d-modelservice.modelArtifacts.name` |
 | Endpoint | 模型服务访问地址，需包含协议与 `/v1` 路径 | `http://<gateway-service>.<namespace>/v1` |
 
-## 方式一：在 Hydra 配置 MaaS 模型
+## 方式一：在 Hydra 配置模型服务
 
-在 MaaS 运维管理页面，为目标模型填写以下核心信息：
+在运维管理视图的模型创建页面，为目标模型填写以下核心信息：
 
 1. **模型 ID**
    

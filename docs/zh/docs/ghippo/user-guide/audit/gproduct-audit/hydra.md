@@ -7,9 +7,9 @@ hide:
 
 | 事件名称 | 资源类型 |
 | ------- | ------ |
-| CreateMAASModel:创建MAAS模型                    | MAASModel        |
-| UpdateMAASModel:更新MAAS模型配置                | MAASModel        |
-| UpdateMAASModelStatus:启用/禁用MAAS模型体验功能 | EnabledMAASModel |
+| CreateMAASModel:创建模型                    | MAASModel        |
+| UpdateMAASModel:更新模型配置                | MAASModel        |
+| UpdateMAASModelStatus:启用/禁用模型体验功能 | EnabledMAASModel |
 | CreateModel:创建模型                            | Model            |
 | UpdateModel:更新模型信息                        | Model            |
 | DeleteModel:删除模型                            | Model            |

@@ -23,7 +23,8 @@
 
 - API Key：输入您的 API Key
 - API Host：
-    - MaaS 输入使用 `https://chat.d.run`
+
+    - 模型服务输入使用 `https://chat.d.run`
     - 独立部署的模型服务，查看模型实例详情，一般是 `https://<region>.d.run`
 
 ### 管理可用的模型

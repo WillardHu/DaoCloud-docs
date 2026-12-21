@@ -4,12 +4,12 @@
 
 Hydra 提供了两种大模型的托管方式，您可以根据自己的需求任选其一：
 
-- MaaS by Token：使用 token 计量，共享资源，用户无需部署模型实例即可调用模型
+- 模型服务 by Token：使用 token 计量，共享资源，用户无需部署模型实例即可调用模型
 - 模型服务：用户独享实例，API 调用次数不受限制
 
 ## 目前支持的模型与托管方式
 
-| 模型名称                      | MaaS by Token | 模型服务 |
+| 模型名称                      | 模型服务 by Token | 模型服务 |
 | ----------------------------- | ------------- | -------- |
 | 🔥 DeepSeek-R1                | ✅            |          |
 | 🔥 DeepSeek-V3                | ✅            |          |
@@ -30,14 +30,14 @@ Hydra 提供了两种大模型的托管方式，您可以根据自己的需求�
 
 | 调用方式      | Endpoint            |
 | ------------- | ------------------- |
-| MaaS by Token | `chat.d.run`        |
+| 模型服务 by Token | `chat.d.run`        |
 | 模型服务      | `<region>.d.run` |
 
 ## API 调用示例
 
-### 使用 MaaS by Token 调用
+### 使用 模型服务 by Token 调用
 
-要使用 MaaS by Token 调用模型，请按照以下步骤操作：
+要使用 模型服务 by Token 调用模型，请按照以下步骤操作：
 
 1. **获取 API Key**：登录用户控制台，[创建一个新的 API Key](./apikey.md)
 2. **设置 Endpoint**：将 SDK 的 endpoint 替换为 `chat.d.run`
@@ -88,7 +88,7 @@ print(response.choices[0].text)
 
 ### Q1 如何选择调用方式？
 
-- **MaaS by Token**：适用于轻量级、不频繁的调用场景
+- **模型服务 by Token**：适用于轻量级、不频繁的调用场景
 - **Instance**：适用于需要高性能、频繁调用的场景
 
 ### Q2 如何查看我的 API Key？
@@ -97,5 +97,5 @@ print(response.choices[0].text)
 
 ### Q3 如何获取模型名称？
 
-- MaaS by Token 的模型名称由 `public/` 和模型名称组成，例如 `public/deepseek-r1`，可在模型详情页查看。
+- 模型服务 by Token 的模型名称由 `public/` 和模型名称组成，例如 `public/deepseek-r1`，可在模型详情页查看。
 - 模型服务部署的模型名称由用户名和模型名称组成，例如 `u-1100a15812cc/qwen2`，可在模型列表一键复制。

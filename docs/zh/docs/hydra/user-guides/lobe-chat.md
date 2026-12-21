@@ -37,7 +37,7 @@ Lobe Chat 也支持在部署后，用户自行去添加模型服务商配置。
 
 - API Key：输入您的 API Key
 - API Host：
-    - MaaS 输入使用 `https://chat.d.run/v1`
+    - 模型服务输入使用 `https://chat.d.run/v1`
     - 独立部署的模型服务，查看模型实例详情，一般是 `https://<region>.d.run/v1`
 - 配置自定义模型：如 `public/deepseek-r1`
 

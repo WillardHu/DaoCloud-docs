@@ -292,7 +292,7 @@ LLM 推理优化中，一个很容易出现的误区是：
 
 上述 KV Cache 管理、P/D 分离和 Router 能力，正是 DaoCloud 深度参与的方向。
 
-DaoCloud 自 2025 年起作为 **Contributor** 加入 llm-d 项目，在 [ADOPTERS.md](https://github.com/llm-d/llm-d/blob/main/ADOPTERS.md) 中被列为贡献者，其核心贡献围绕 **P/D 分离与 KV-cache 架构** 展开，并将这些能力落地到 DaoCloud 的 d.run MaaS 平台中。
+DaoCloud 自 2025 年起作为 **Contributor** 加入 llm-d 项目，在 [ADOPTERS.md](https://github.com/llm-d/llm-d/blob/main/ADOPTERS.md) 中被列为贡献者，其核心贡献围绕 **P/D 分离与 KV-cache 架构** 展开，并将这些能力落地到 DaoCloud 的 d.run 模型服务平台中。
 
 以下是目前在 llm-d 项目中活跃的 DaoCloud 贡献者（统计截至 2026 年 8 月，涵盖 llm-d 及 llm-d-incubation 仓库的已合并 PR）：
 

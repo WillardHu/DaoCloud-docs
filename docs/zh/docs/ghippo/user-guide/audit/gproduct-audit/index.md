@@ -104,11 +104,11 @@ hide:
 
     [:arrow_forward: 查看详情](virtnest.md)
 
-- :material-cloud-check:{ .lg .middle } __算力云__
+- :material-cloud-check:{ .lg .middle } __算力管理平台__
 
     ---
 
-    算力云模块的审计项汇总。
+    算力管理平台模块的审计项汇总。
 
     [:arrow_forward: 查看详情](zestu.md)
 </div>

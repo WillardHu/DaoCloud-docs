@@ -35,7 +35,7 @@
 
 使用 OpenAI 兼容接口调用，以 Python 为例：
 
-=== "MaaS by Token（共享资源，按 Token 计费）"
+=== "模型服务 by Token（共享资源，按 Token 计费）"
 
     ```python
     import openai

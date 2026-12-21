@@ -155,7 +155,7 @@ hide:
 <li>Preflight 预检框架（插件化，检测网络/存储/权限）</li>
 <li><a href="https://gateway-api.sigs.k8s.io/">Gateway API</a> 迁移启动（Ingress 退休）</li>
 <li>日志聚合能力增强</li>
-<li>算力云运营平台管理后台</li>
+<li>算力管理平台管理后台</li>
 <li>算力基线梳理与计费模式优化</li>
 <li>Ghippo 管理后台界面化</li>
 <li>CSP 用户双因子认证（2FA）</li>
@@ -164,7 +164,7 @@ hide:
 <li>滚动升级（零停机，金丝雀 + 回滚）</li>
 <li><mark>Gateway API 迁移完成</mark></li>
 <li>部署时间 → 15 分钟（从 ~2 小时）</li>
-<li>算力云运营平台完善（租户隔离、库存管理、计费互转、GPU 升降级）</li>
+<li>算力管理平台完善（租户隔离、库存管理、计费互转、GPU 升降级）</li>
 <li>裸金属部署工具（集群装机、自动化测试、单机排障）</li>
 </ul></td>
 <td><ul>
