@@ -6,8 +6,7 @@
 
 We currently have 2 websites:
 
-- [DCE Website](https://docs.daocloud.io/): DCE external product documentation and news portal
-- [d.run Website](https://docs.d.run/): d.run external product documentation and news portal
+- [DaoCloud Documentation Center](https://docs.daocloud.io/): DCE external product documentation and news portal
 
 GitHub hosts 3 repositories related to Technical Writer:
 
@@ -26,5 +25,4 @@ GitHub hosts 3 repositories related to Technical Writer:
 - [DaoCloud Open Source Ecosystem](../../community/index.md) should be consistent with community projects. For example, if Kubean joins Sandbox, related pages should also be updated
 - [Cloud Native Institute](../../native/knowledge/index.md) collects community news like KubeCon, some beginner tutorials, common Git commands and regular expressions
 - [OpenAPI Documentation](https://docs.daocloud.io/openapi/index.html): After each monthly release, remember to merge PRs of related modules, then regularly update nav and index pages
-- [d.run Documentation](https://docs.d.run/) should also be consistent with the UI. This is a new project with fast development iterations, documentation should keep up
 - Product whitepapers, software copyright, SOP process documentation, and documentation support for presales and delivery colleagues

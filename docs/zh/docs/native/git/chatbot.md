@@ -2,12 +2,9 @@
 
 !!! note
 
-    本文仅适合有权限的管理员阅读，方便维护 docs.d.run 和 docs.daocloud.io 等网站的聊天机器人。
+    本文仅适合有权限的管理员阅读，方便维护 docs.daocloud.io 等网站的聊天机器人。
 
 ## 环境
-
-目前所用的维护环境为：
-https://console.d.run/dak
 
 需要有 DAK 的管理员权限。
 
@@ -19,7 +16,6 @@ https://console.d.run/dak
    目前有 2 个语料库：
 
     - daocloud-docs 对应 docs.daocloud.io
-    - d.run-docs 对应 docs.d.run
 
     ![prepare csv](./images/chatbot01.png)
 
@@ -41,7 +37,7 @@ https://console.d.run/dak
 [PR #5969](https://github.com/DaoCloud/DaoCloud-docs/pull/5969)，
 在中英文目录的 main.html 中，增加以下 script 代码段：
 
-```html
+```html title="example"
 <script src="https://console.d.run/drun-copilot/chatbot-sdk.umd.js?ws=302&token=ZjgxNzgwNTktMmZjNS00NTZhLWI0YTItNzYyMzQ4MDE1MzFh"></script>
 ```
 

@@ -13,7 +13,6 @@ DaoCloud’s main products currently include the cloud-native operating system D
 | Site | Description | Generator | Build Method | Repo |
 |-----|-----|-------|---------|----------|
 | [DCE](https://docs.daocloud.io) | A high-performance, scalable cloud-native OS. Its documentation source is fully open source | mkdocs-material | cloudflare/wrangler-action@v3 | https://github.com/DaoCloud/DaoCloud-docs |
-| [d.run](https://docs.d.run) | AIGC integrated compute management, large model services, and operations platform. Documentation source fully open | mkdocs-material | cloudflare/wrangler-action@v3 | https://github.com/d-run/drun-docs |
 
 ### CNCF Sandbox
 

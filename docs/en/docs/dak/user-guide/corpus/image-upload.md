@@ -26,7 +26,7 @@ For xlsx documents, please organize them according to the template requirements,
 
 ## Generating Image and Text Corpus
 
-1. Log into the environment: https://console.d.run/ai-tools/lab? Password: aitools.
+1. Log into the environment
 
     <!-- !\[.*?\]\((?:https?:\/\/)?\S+\.(?:png|jpg|jpeg|gif|bmp)\) -->
 

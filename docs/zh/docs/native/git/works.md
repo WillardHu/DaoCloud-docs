@@ -6,8 +6,7 @@
 
 我们目前有 2 个网站：
 
-- [DCE Website](https://docs.daocloud.io/)：DCE 对外的产品文档和新闻门户
-- [d.run Website](https://docs.d.run/)：d.run 对外的产品文档和新闻门户
+- [DaoCloud 文档中心](https://docs.daocloud.io/)：DCE 对外的产品文档和新闻门户
 
 GitHub 上托管了 3 个仓库跟 Technical Writer 有关：
 
@@ -26,7 +25,6 @@ GitHub 上托管了 3 个仓库跟 Technical Writer 有关：
 - [DaoCloud 开源生态](../../community/index.md)要与社区项目保持一致，比如最近 Kubean 加入了 Sandbox，那相关页面也要更新
 - [云原生研究院](../../native/knowledge/index.md)会收录一些社区新闻，比如 KubeCon，还有一些新手教程，常用的 Git 命令和正则表达式等
 - [OpenAPI 文档](https://docs.daocloud.io/openapi/index.html)：每月发版后，要记得 merge 相关模块的 PR，然后定期更新 nav 和 index 页面
-- [d.run 文档](https://docs.d.run/)同样要与 UI 界面保持一致，这是个新项目，开发迭代比较快，那文档也要跟上进度
 - 产品白皮书、软件著作权、SOP 流程文档以及对售前交付等同事的文档支持
 - 确保从 Google、百度能搜到你编辑的内容，只要你活跃度够高，搜索结果就会在前面
 

@@ -67,7 +67,6 @@ In 2023, Michael participated in several open-source projects, with the static c
 - Websites compiled using MkDocs:
 
     - [docs.daocloud.io](http://docs.daocloud.io): The global documentation site for the fifth-generation cloud-native operating system open-sourced by DaoCloud, with Michael as the owner.
-    - [docs.d.run](https://docs.d.run/): The global documentation site for the computing operating system open-sourced by DaoCloud, with Michael as the owner.
     - [kubean.io](https://kubean-io.github.io/kubean/en/): An open-source project donated by DaoCloud to CNCF, successfully joining the Sandbox, with Michael as one of the maintainers.
     - [spiderpool.io](https://spidernet-io.github.io/spiderpool/): An open-source project donated by DaoCloud to CNCF, successfully joining the Sandbox, with Michael as one of the maintainers.
 

@@ -26,7 +26,7 @@ Q：问题，A：答案。
 
 ## 生成图文语料
 
-1. 登录环境: https://console.d.run/ai-tools/lab? 密码：aitools。
+1. 登录环境
 
     ![登录环境](./images/picture4.jpg)
 

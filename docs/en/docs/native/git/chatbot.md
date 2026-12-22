@@ -2,12 +2,9 @@
 
 !!! note
 
-    This article is only suitable for administrators with permissions to maintain chatbots on websites like docs.d.run and docs.daocloud.io.
+    This article is only suitable for administrators with permissions to maintain chatbots on websites like docs.daocloud.io.
 
 ## Environment
-
-Currently used maintenance environment:
-https://console.d.run/dak
 
 DAK administrator permissions are required.
 
@@ -18,7 +15,6 @@ DAK administrator permissions are required.
    Currently there are 2 corpora:
 
     - daocloud-docs corresponds to docs.daocloud.io
-    - d.run-docs corresponds to docs.d.run
 
     <!-- ![prepare csv](./images/chatbot01.png) -->
 
