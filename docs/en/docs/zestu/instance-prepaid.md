@@ -101,7 +101,7 @@ For instances set to **Auto-renew (Annual/Monthly)**, the platform ensures unint
 
 - If deduction fails for 7 consecutive days, the instance will automatically shut down on expiration.  
 - Billing stops but configuration is retained temporarily.  
-- You can restart the instance manually after topping up your account, choosing to continue annual/monthly or switch to pay-as-you-go.
+- You can restart the instance manually, choosing to continue annual/monthly or switch to pay-as-you-go.
 
 !!! warning
 

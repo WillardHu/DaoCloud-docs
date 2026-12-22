@@ -41,7 +41,7 @@ The KPIs and regular panels on this page refresh about once per minute. Use the 
 | Model contribution | Shows how different models contribute to platform business. | Operations, Enterprise |
 | Tenant value quadrants and growth trend | Observes customer distribution by token consumption and revenue, and shows recent tenant growth trends. | Operations |
 | Platform revenue trend and revenue sources | Shows how platform revenue changes and how it is composed. | Operations |
-| Balance and voucher overview, new user trend | Shows balance, top-ups, and vouchers, as well as changes in new users. | Operations |
+| Balance and voucher overview, new user trend | Shows balance and vouchers, as well as changes in new users. | Operations |
 | Health summary and business recommendations | Summarizes platform health, risk identification, and business recommendations. | Operations, Enterprise |
 
 Some panels may use fixed windows and do not necessarily follow the time filter at the top of the page. Pay attention to the statistical range shown on each panel when comparing metrics.
@@ -54,7 +54,7 @@ The top of the page shows real-time throughput, rated capacity, capacity utiliza
 
 The lower part of the page provides month-end revenue and gross profit forecasts, capacity bottleneck alerts, the capacity monetization funnel, consumption distribution and concentration analysis by customer, revenue and gross profit trends and forecasts, and model contribution. Customer concentration is calculated from customer token consumption as Top1, Top3, Top5, and long-tail shares, and customer dependency is identified using the risk level shown on the page. The tenant value quadrants combine token consumption and revenue contribution to observe customer distribution; the tenant growth trend shows customers that have grown quickly recently.
 
-The platform revenue analysis shows revenue trends and composition; the balance and voucher overview shows balance, top-ups, and vouchers; the new user trend shows recent changes in new users. Risk identification and business recommendations help you spot anomalies in business metrics and identify corrective actions.
+The platform revenue analysis shows revenue trends and composition; the balance and voucher overview shows balance and vouchers; the new user trend shows recent changes in new users. Risk identification and business recommendations help you spot anomalies in business metrics and identify corrective actions.
 
 ## Enterprise Mode (WS)
 

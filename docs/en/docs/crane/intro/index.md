@@ -35,7 +35,7 @@ Depending on the deployment mode, the metrics on the Business Overview Panel dif
 
 - [Business Overview Panel](../user-guide/singlepage.md)
 - [Business Cockpit Release Notes](./release-notes.md)
-- [Billing Center](../../leopard/index.md): go to Billing Center for operations related to bills, top-ups, and billing
+- [Billing Center](../../leopard/index.md)
 
 [Download Center](https://docs.daocloud.io/en/download/){ .md-button }
 [Learn about d.run Token Factory](https://docs.daocloud.io/en/tf/){ .md-button }

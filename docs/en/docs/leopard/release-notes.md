@@ -29,7 +29,7 @@ This page lists the release notes for Billing Center to help you understand the 
 - **New** The order management list API, with adjusted authentication for the order detail API.
 - **New** The operations console transaction query and export APIs.
 - **New** Consumption record APIs: consumption summaries for primary and standalone accounts, sub-account consumption, per-user consumption breakdowns, and active users (sortable by consumption amount or active days).
-- **New** Consumption statistics APIs: platform-wide consumption amount, top-up amount, and active user count by hour, day, week, month, and year.
+- **New** Consumption statistics APIs: platform-wide consumption and active user count by hour, day, week, month, and year.
 - **New** Support for exporting platform consumption details and user consumption summaries to Excel files.
 - **New** Billing cycle records include runtime information about Compute Cloud instances.
 - **New** The `UserState` API adds the `cash_amount` field, returning the available cash balance excluding vouchers.

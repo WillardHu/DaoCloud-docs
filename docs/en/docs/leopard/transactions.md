@@ -33,7 +33,7 @@ After signing in, a sub-account sees only its own transaction records. The list 
 | Serial Number | A unique identifier for a single transaction in the Transactions. |
 | Transaction Time | The specific time of the transaction. |
 | Income/Expense | Types include Income and Expense. |
-| Transaction Type | Types include Recharge, Consume, and Refund. |
+| Transaction Type | Types include Consume and Refund. |
 | Transaction Channel | The channel of the transaction, categorized as: Alipay, balance. |
 | Bill ID | The bill number associated with the transaction; if none, it displays -. |
 | Username / User ID | The account name and unique identifier that initiated the transaction. |

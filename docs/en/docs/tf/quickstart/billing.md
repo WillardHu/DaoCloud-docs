@@ -22,17 +22,13 @@ This tutorial shows you how to view operational data in the [Dashboard](../crane
 
 ## Manage the Wallet and Bills
 
-1. Open **Cost Center** in the product navigation and go to the [Wallet](../leopard/index.md) page to view the cash balance and vouchers.
+1. Open **Cost Center** in the product navigation and go to the [Wallet](../leopard/index.md) page to view the balance and vouchers.
 
-    ![Wallet](../../leopard/images/main-account-wallet-en.png){width=900px}
-
-2. Top up the wallet via [online payment](../leopard/index.md) or offline bank transfer. Invoices can only be issued after the topped-up amount is consumed.
-
-3. Check top-up and payment records as needed in [Transactions](../leopard/transactions.md).
+2. Check records as needed in [Transactions](../leopard/transactions.md).
 
     ![Transactions](../../leopard/images/main-account-transactions-en.png){width=900px}
 
-4. In [Bills](../leopard/bills.md), view the metering results of Token and resource consumption by module and time dimension, and reconcile the cost of model invocations.
+3. In [Bills](../leopard/bills.md), view the metering results of Token and resource consumption by module and time dimension, and reconcile the cost of model invocations.
 
 ## Verification
 

@@ -41,16 +41,16 @@ By default, automatic refunds are credited back to the account wallet balance. T
 
 **Eligibility**
 
-- Refund required for cash recharged into wallet  
-- Abnormal recharge or erroneous transaction  
+- Refund required for the cash balance in the wallet  
+- Abnormal account activity or erroneous operation  
 - Account closure or business termination requiring balance settlement  
 
 **Application Process**
 
 1. Contact customer support to submit a refund request  
-2. Provide proof of recharge and identity verification  
+2. Provide relevant proof and identity verification  
 3. Customer support reviews the validity of the request  
-4. Upon approval, refund is made via the original payment channel  
+4. Upon approval, refund is made via the original channel  
 
 **Processing Time**
 

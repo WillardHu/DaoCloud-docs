@@ -22,17 +22,13 @@
 
 ## 管理钱包与账单
 
-1. 在产品导航中打开 **费用中心**，进入[钱包](../leopard/index.md)页面，查看现金余额与代金券。
+1. 在产品导航中打开 **费用中心**，进入[钱包](../leopard/index.md)页面，查看余额与代金券。
 
-    ![钱包](../../leopard/images/main-account-wallet-zh.png){width=900px}
-
-2. 通过[线上充值](../leopard/index.md)或线下汇款为钱包充值；充值金额只有在消费后才可开具发票。
-
-3. 在[收支明细](../leopard/transactions.md)中按需查看充值与支付记录。
+1. 在[收支明细](../leopard/transactions.md)中按需查看记录。
 
     ![收支明细](../../leopard/images/main-account-transactions-zh.png){width=900px}
 
-4. 在[账单](../leopard/bills.md)中按模块和时间维度查看 Token 与资源消耗的计量结果，核对模型调用的费用。
+1. 在[账单](../leopard/bills.md)中按模块和时间维度查看 Token 与资源消耗的计量结果，核对模型调用的费用。
 
 ## 验证结果
 
