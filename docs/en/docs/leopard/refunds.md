@@ -7,7 +7,7 @@ Based on different product types and billing modes, the d.run platform has estab
 
 By default, automatic refunds are credited back to the account wallet balance. The refunded balance can be used for future consumption.
 
-### Pay-as-you-go
+<!-- ### Pay-as-you-go
 
 **Container Instances (Pay-as-you-go)**
 
@@ -22,7 +22,7 @@ By default, automatic refunds are credited back to the account wallet balance. T
 - **Free quota**: No refund applies within the 20GB free quota  
 - **Excess usage**: Charged based on actual usage, stops automatically after deletion  
 
-**MaaS Model Service**
+**Model Service**
 
 - **Refund method**: Charged based on actual usage; no prepayment, hence no refund required  
 - **Billing stop**: No further charges once calls stop  
@@ -35,7 +35,7 @@ By default, automatic refunds are credited back to the account wallet balance. T
 - **Refund eligibility**: Refund requests supported within the subscription validity period  
 - **Refund calculation**: Based on the proportion of unused duration  
 - **Refund formula**: Refund = Order Amount × (Remaining Days / Total Days)  
-- **Processing**: Processed in real time without manual intervention  
+- **Processing**: Processed in real time without manual intervention -->
 
 ## Wallet Balance Refund
 

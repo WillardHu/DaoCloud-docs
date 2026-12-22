@@ -648,7 +648,6 @@ nav:
               - Orders: tf/leopard/orders.md
               - Bills:
                   - tf/leopard/bills.md
-                  - Pricing Rules: tf/leopard/pricing-rules.md
                   - Refund Notes: tf/leopard/refunds.md
               - Voucher: tf/leopard/voucher.md
               - Credit Limit: tf/leopard/credit_limit.md

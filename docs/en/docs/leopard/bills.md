@@ -35,10 +35,10 @@ Go to the **Bills** page and click **Bill Details** to view the list of bills on
 | Product Name | The name of the product involved in the bill |
 | Resource Name/ID | The name or unique identifier of the specific resource related to the consumption |
 | Billing Item | The resource specification or usage item corresponding to this charge |
-| Billing Type | The billing mode of the resource, such as annual/monthly subscription or pay-as-you-go |
+| Billing Type | The billing mode of the resource |
 | Usage (Unit) | The actual usage of the resource, displayed in the unit of the resource, such as hours, GB, and so on |
 | Order ID | The order ID associated with this bill, making it easier to trace the specific source of consumption |
-| Username / User ID | The user information that triggered this resource consumption |
+| Username/User ID | The user information that triggered this resource consumption |
 | Original Price | The cost of the resource before any discounts or promotions are deducted |
 | Voucher Deduction | The amount deducted by vouchers in this bill |
 | Cash Amount | The actual cash amount paid by the account, that is, the amount payable after discounts are deducted |

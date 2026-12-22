@@ -27,12 +27,6 @@ The Billing Center is the unified expense management entry point on the d.run pl
 
     Review expenses across multiple dimensions, view bill details and monthly bills, and export them for reconciliation.
 
--   :material-currency-cny:{ .lg .middle } __[Billing Rules](./pricing-rules.md)__
-
-    ---
-
-    Learn about the platform's billing mechanism, product pricing standards, and expense management policies.
-
 -   :material-undo-variant:{ .lg .middle } __[Refund Policy](./refunds.md)__
 
     ---
@@ -56,6 +50,12 @@ The Billing Center is the unified expense management entry point on the d.run pl
     ---
 
     Invite friends to join the platform and track referral progress and rewards.
+
+-   :material-history:{ .lg .middle } __[Release Notes](./release-notes.md)__
+
+    ---
+
+    View release records and update notes for each version of the Billing Center.
 
 -   :material-backup-restore:{ .lg .middle } __[Rollback Guide](./rollback.md)__
 

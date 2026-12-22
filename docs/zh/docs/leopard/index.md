@@ -27,12 +27,6 @@ hide:
 
     多维度统计费用，查看账单明细与月账单，支持导出与对账。
 
--   :material-currency-cny:{ .lg .middle } __[计费规则](./pricing-rules.md)__
-
-    ---
-
-    了解平台的计费机制、各产品的收费标准及费用管理政策。
-
 -   :material-undo-variant:{ .lg .middle } __[退费说明](./refunds.md)__
 
     ---

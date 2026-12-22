@@ -651,7 +651,6 @@ nav:
               - 订单管理: tf/leopard/orders.md
               - 账单管理:
                   - tf/leopard/bills.md
-                  - 计费规则: tf/leopard/pricing-rules.md
                   - 退费说明: tf/leopard/refunds.md
               - 代金券: tf/leopard/voucher.md
               - 限额管理: tf/leopard/credit_limit.md
