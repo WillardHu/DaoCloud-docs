@@ -5,8 +5,8 @@ hide:
 
 # Billing Rules
 
-Welcome to the d.run Cloud Service Platform! To help you better understand and manage your expenses, we have prepared this billing rules document.  
-This document explains in detail the billing mechanisms, pricing standards of each product, and related expense management policies to help you plan and control costs effectively.
+This document describes the billing methods, settlement behaviors, and configuration options supported by the Billing Center.  
+Actual prices, settlement rules, and discount policies are set by the operator of your deployment environment. Refer to the rules published in that environment.
 
 ## Billing System Overview
 
@@ -18,37 +18,35 @@ The platform adopts an enterprise-grade multi-layer billing architecture, consis
 - **Robust Data Management**: Dedicated data layer to manage account balances, orders, bills, and usage information  
 - **Full Audit Tracking**: Detailed data records support expense queries and audits, improving financial transparency  
 
-## Billing Principles and Service Commitments
+## Billing Principles
 
-### Accurate Billing Commitment
+### Metering and Settlement
 
-**Per-second billing with hourly settlement**
+**Per-second metering with hourly settlement**
 
-- Billing is calculated per second, ensuring you only pay for actual resource usage  
-- Fees are settled at the top of the hour, maximizing your benefits  
+- Resource usage is metered with per-second precision; the billing unit is configured by the operator  
+- Fees are settled at the top of the hour  
 
 **Smart Trigger Mechanism**
 
 - Node trigger: Billing automatically starts when a resource is created or launched  
-- Event trigger: Billing precisely stops or adjusts when a resource is shut down, deleted, or reconfigured  
+- Event trigger: Billing stops or adjusts when a resource is shut down, deleted, or reconfigured  
 - Prevents duplicate charges for idle or deleted resources  
 
-### Service Guarantee Mechanism
+### System Behaviors
 
-**Fault Tolerance**
+**Order exception handling**
 
-- Abnormal orders caused by system failures are automatically voided, ensuring you won’t be charged incorrectly  
-- Comprehensive handling processes protect your rights in case of exceptions  
+- Abnormal orders caused by system failures can be voided automatically; the handling rules are configured by the operator  
 
-**Real-time Monitoring**
+**Status monitoring**
 
-- 24/7 real-time monitoring of resource status ensures billing accuracy  
+- 24/7 resource status monitoring is used for billing accuracy checks  
 - Supports differentiated billing strategies for different products  
 
-**User-friendly Policies**
+**Balance and refunds**
 
-- A grace period is provided when the balance is insufficient, preventing sudden service interruption  
-- Flexible refund mechanisms safeguard your legitimate rights  
+- Whether a grace period for insufficient balance is provided, its length, and refund rules are configured by the operator  
 
 ## Product Billing Details
 
@@ -71,12 +69,12 @@ The platform adopts an enterprise-grade multi-layer billing architecture, consis
 
 **Billing Rules**
 
-- **Free quota**: Each account gets 20GB of free storage  
-- **Billing start**: Charges apply once usage exceeds 20GB  
+- **Free quota**: By default, each account gets 20GB of free storage; the quota is configured by the operator  
+- **Billing start**: Charges apply once usage exceeds the free quota  
 - **Settlement**: Hourly on the clock  
 - **Billing mode**: Pay-as-you-go  
 
-### MaaS (Model as a Service)
+### Model Service
 
 **Billing mode**: Pay-as-you-go, based on actual calls  
 
@@ -101,12 +99,14 @@ The platform adopts an enterprise-grade multi-layer billing architecture, consis
 
 ## Billing Rules Summary
 
+The following table shows default configuration examples. Actual billing modes and parameters are set by the operator of your deployment environment.
+
 | Product Type     | Billing Mode   | Billing Start Time   | Settlement Cycle            | Notes |
 | ---------------- | -------------- | -------------------- | --------------------------- | ----- |
-| Container Instance | Pay-as-you-go | Resource launch      | Hourly or when resource stops | Per-second billing |
+| Container Instance | Pay-as-you-go | Resource launch      | Hourly or when resource stops | Per-second metering |
 |                  | Subscription   | Order payment success | Refund supported by usage   | More cost-effective for long-term, flexible refund |
-| File Storage     | Pay-as-you-go  | Exceeding 20GB quota | Hourly                      | 20GB free quota, extra usage billed |
-| MaaS Model Service | Pay-as-you-go | Actual API call      | By billing cycle            | Text billed by tokens, image billed per generation |
+| File Storage     | Pay-as-you-go  | Exceeding free quota | Hourly                      | 20GB free quota by default, extra usage billed |
+| Model Service    | Pay-as-you-go  | Actual API call      | By billing cycle            | Text billed by tokens, image billed per generation |
 | Private Model    | Pay-as-you-go  | Resource launch      | Hourly or when resource stops | Supports dynamic scaling, billed by new config |
 
 ## Expense Management Recommendations
@@ -116,7 +116,7 @@ The platform adopts an enterprise-grade multi-layer billing architecture, consis
 1. **Choose the right billing mode**: Subscription for long-term usage, pay-as-you-go for temporary needs  
 2. **Manage resources promptly**: Shut down or delete unused resources to avoid unnecessary charges  
 3. **Monitor usage**: Regularly check bills and usage to plan resources efficiently  
-4. **Utilize free quota**: The 20GB free storage quota can cover basic needs  
+4. **Utilize free quota**: The default free storage quota can cover basic needs  
 
 **Billing Query & Management**
 
@@ -124,13 +124,6 @@ The platform adopts an enterprise-grade multi-layer billing architecture, consis
 - Bills can be queried by time, product type, and more  
 - Clear expense analysis and trend charts are provided  
 
-## Customer Service Commitment
+## Billing Questions
 
-We promise to provide you with:
-
-- **Transparent billing**: All rules are public and transparent, with no hidden charges  
-- **Accurate measurement**: Advanced billing system ensures precision  
-- **Timely settlement**: Fees are settled punctually as promised  
-- **Professional support**: Our support team is always ready to assist with billing questions  
-
-Thank you for choosing our services! If you have any questions about billing rules, please contact the DaoCloud support team.  
+If you have questions about billing rules, bills, or refunds, contact the operator of your deployment environment.

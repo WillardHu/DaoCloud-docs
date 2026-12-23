@@ -10,12 +10,12 @@ This article introduces how to directly use DeepSeek through container instances
 
 ## Prerequisites
 
-- [Register and log in to d.run](../index.md)
-- Account balance must be greater than or equal to the unit price of the selected resource type
+- Signed in to [Compute Cloud](../index.md)
+- Account balance or available quota meets the requirement of the selected resource type
 
 ## Create DeepSeek Instance
 
-1. Log in to the d.run platform, select **Compute Cloud**, then enter the **Compute Market**. On the Compute Market page, select the compute specification, click **Buy Now**, and proceed to the container instance creation page.
+1. Sign in to Compute Cloud and enter the **Compute Market**. On the Compute Market page, select the compute specification, click **Buy Now**, and proceed to the container instance creation page.
 
     !!! tip
 

@@ -19,7 +19,7 @@ such as Docker buildx and Compose to meet containerized development needs in com
 
 Enable the Docker feature when creating a container instance:
 
-1. Log in to the d.run platform, go to **Compute Cloud** -> **Container Instances**, and click the **Create** button.
+1. Log in to Compute Cloud, go to **Container Instances**, and click the **Create** button.
 2. On the creation page, find the **Advanced Configuration** option and expand the advanced configuration panel.
 3. In the advanced configuration, select the **Enable Docker** option.
 4. After completing the other configurations, click **OK** to create the instance.

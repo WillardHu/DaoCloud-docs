@@ -23,7 +23,7 @@ The Token Factory is built on heterogeneous compute clusters, managing and sched
 
 === "Park & Regional Token Services"
 
-    Manage and schedule compute resources across organizations, architectures, and data centers within a region in a unified manner, converting compute into standardized Token services and providing on-demand, pay-as-you-go model services for park enterprises and regional users.
+    Manage and schedule compute resources across organizations, architectures, and data centers within a region in a unified manner, converting compute into standardized Token services and supporting on-demand, pay-as-you-go model services for park enterprises and regional users.
 
     ![Park & regional Token service scenario](images/scenario-park.svg)
 

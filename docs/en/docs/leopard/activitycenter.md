@@ -1,6 +1,6 @@
 # Activity Center
 
-The **Activity Center** is an incentive and engagement space that the d.run platform provides for users. Through the referral mechanism, users can invite friends to join the platform and track referral progress and reward distribution in real time.
+The **Activity Center** is an incentive and engagement module provided by the Billing Center; whether it is enabled is decided by the operator of your deployment environment. Through the referral mechanism, users can invite friends to join the platform and track referral progress and reward distribution in real time.
 
 ## Initialize the Referral Feature
 

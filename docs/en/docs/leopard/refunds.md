@@ -1,7 +1,7 @@
-# Refund Policy (Trial)
+# Refund Policy
 
-We provide a flexible refund mechanism to ensure users’ rights are protected under reasonable circumstances.  
-Based on different product types and billing modes, the d.run platform has established corresponding refund policies to ensure fair and reasonable expense handling when users change requirements or terminate services.
+The Billing Center supports configuring refund rules by product type and billing mode.  
+Specific refund policies, application procedures, and processing times are set by the operator of your deployment environment.
 
 ## Refunds to Wallet Balance
 
@@ -47,15 +47,14 @@ By default, automatic refunds are credited back to the account wallet balance. T
 
 **Application Process**
 
-1. Contact customer support to submit a refund request  
-2. Provide relevant proof and identity verification  
-3. Customer support reviews the validity of the request  
-4. Upon approval, refund is made via the original channel  
+1. Contact the operator of your deployment environment to submit a refund request  
+2. Provide relevant proof and identity verification as required by the operator  
+3. The operator reviews the refund request  
+4. Upon approval, the refund is issued in the manner specified by the operator  
 
 **Processing Time**
 
-- Review: 1–3 business days  
-- Refund arrival: 3–7 business days depending on the payment channel  
+- Review and refund arrival times are specified by the operator of your deployment environment  
 
 ## Voucher Policy
 
@@ -81,15 +80,7 @@ By default, automatic refunds are credited back to the account wallet balance. T
 - **Original channel**: Refunds are returned via the original payment method  
 - **Transparent**: Detailed refund calculation is provided  
 
-## Customer Support Contact
+## Inquiries and Requests
 
-For refund requests or policy inquiries, please contact us via:
-
-- Contact Support  
-- **Working hours**: Monday–Friday, 9:00–18:00  
-- **Response time**: Within 1 hour during working hours  
-
-!!! note
-
-    To ensure timely processing of your refund request, please prepare your order details and reason for the refund before contacting support.  
-    We are committed to providing fair and transparent refund services within reasonable limits.
+For refund requests or policy inquiries, contact the operator of your deployment environment.  
+Please have your order details and reason for the refund ready when you contact them.

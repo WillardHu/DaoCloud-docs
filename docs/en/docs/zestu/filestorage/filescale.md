@@ -7,7 +7,7 @@ scaling down lets you release excess storage resources after data cleanup or a d
 File storage scaling supports online adjustment without service interruption. During the adjustment, all container instances that mount this storage can still read and write data normally.
 This capability suits scenarios with large data fluctuations or a need for long-term, stable access to shared files, such as log archiving, model training datasets, and media file processing.
 
-The following demonstrates how to scale file storage in d.run.
+The following demonstrates how to scale file storage in Compute Cloud.
 
 ## Prerequisites
 
@@ -16,7 +16,7 @@ The following demonstrates how to scale file storage in d.run.
 
 ## Steps
 
-1. Log in to **d.run**, and go to **Compute Cloud** -> **File Storage**.
+1. Log in to **Compute Cloud**, and go to **File Storage**.
   
 2. On the **File Storage** page, click **Scale** in the upper right corner.
 

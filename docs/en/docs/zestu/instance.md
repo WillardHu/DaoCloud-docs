@@ -19,12 +19,12 @@ In short, container instances provide a flexible, convenient, and efficient comp
 
 ## Prerequisites
 
-- Log in to your d.run account
-- Account balance must be greater than or equal to the unit price of the selected resource type
+- Signed in to Compute Cloud (the entry address depends on your deployment environment)
+- Account balance or available quota meets the requirement of the selected resource type
 
 ## Steps
 
-1. Log in to d.run, which defaults to the **Compute Market** .
+1. Sign in to Compute Cloud, which defaults to the **Compute Market** .
    You can choose the required GPU type and click **Buy Now** ; 
    or switch to **Container Instances** and click the **Create** button to create a new instance.
 
@@ -40,7 +40,7 @@ In short, container instances provide a flexible, convenient, and efficient comp
     | Resource Type | GPU model |
     | Resource | Supports full GPU and vGPU resources; select based on demand. |
     | System Disk | Free capacity is 30 GB, and expansion is not supported. The system disk can be saved to My Images. |
-    | Data Disk | - Free capacity is 50 GB, with support for paid expansion. Billing continues even when the instance is shut down. <br/> - The default maximum expandable capacity is 200 GB. For a larger quota, contact 400-002-6898. The disk cannot be shrunk after expansion. <br/> - Strongly bound to the lifecycle of the container instance: it is automatically mounted when the instance is created and automatically deleted when the instance is deleted. <br/> - Data sharing between instances is not supported. |
+    | Data Disk | - Free capacity is 50 GB, with support for paid expansion. Billing continues even when the instance is shut down. <br/> - The default maximum expandable capacity is 200 GB. For a larger quota, contact the operator of your deployment environment. The disk cannot be shrunk after expansion. <br/> - Strongly bound to the lifecycle of the container instance: it is automatically mounted when the instance is created and automatically deleted when the instance is deleted. <br/> - Data sharing between instances is not supported. |
     | File Storage | After initializing file storage, it will be automatically mounted to the instance, with the default mount path being: /root/data |
     | Image | - Basic images: Supports Pytorch, TensorFlow, Paddle, vLLM, SGLang, and more. <br/> - Application images: Supports popular AI application images such as DeepSeek and ComfyUI. <br/> - My Images: Supports creating container instances from images saved in My Images. <br/> - Image Address: A public or user private image address. For a private image, enter the username and password. |
     | Access Tools | You can choose to access the container instance via Jupyter Notebook and VSCode. If unchecked, the related components will not be installed, and the access tools cannot be changed after creation. |

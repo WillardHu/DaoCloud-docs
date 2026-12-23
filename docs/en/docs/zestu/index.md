@@ -5,11 +5,14 @@ hide:
 
 # Compute Market
 
-The compute market refers to a platform established where independent compute resource
-providers offer various GPU resources and services to users. Users can select suitable
-resource types and billing methods to create container instances based on their actual needs.
+The compute market is the resource selection entry provided by Compute Cloud,
+showing the GPU compute resources and supporting services connected by the operator of your
+deployment environment. Users can browse, filter, and select suitable resource types and
+billing methods to create container instances based on their actual needs.
 
 [View or Download the Compute Cloud User Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/zestu.pdf){ .md-button }
+
+Billing methods and prices below are configured by the operator of your deployment environment. Examples are for reference only.
 
 - Pay-as-you-go: Cost = Duration * Unit Price
 
@@ -19,7 +22,7 @@ resource types and billing methods to create container instances based on their 
 - Annual and Monthly Packages: Reserve resources by month or year for more favorable single-card pricing, paid in full at rental time.
 - Resource Types: Types of GPU resources that can be purchased based on demand when inventory is sufficient.
 
-Click **Buy Now** to go to [Create Container Instance](instance.md).
+Click **Buy Now** to go to [Create Container Instance](instance.md). Button names and entry positions are subject to the actual interface.
 
 [Download Center](https://docs.daocloud.io/en/download/){ .md-button }
 [Learn about d.run Token Factory](https://docs.daocloud.io/en/tf/){ .md-button }

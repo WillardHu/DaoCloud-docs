@@ -12,15 +12,15 @@ With My Images, you can:
 
 !!! note
 
-    d.run provides each user with **50 GB** of free image storage. For additional quota, please contact **400-002-6898**.
+    By default, Compute Cloud provides each user with **50 GB** of free image storage; the quota is configured by the operator of your deployment environment. For additional quota, contact the operator of your deployment environment.
 
 ## Prerequisites
 
-- Logged in to your d.run account
+- Signed in to Compute Cloud
 
 ## Initialize Image Repository
 
-1. Log in to d.run, go to **Compute Cloud** -> **My Images**, select a region, and click **Initialize Image Repository**.
+1. Log in to Compute Cloud, go to **My Images**, select a region, and click **Initialize Image Repository**.
 
     <!-- ![My Images](../images/image01.png) -->
 

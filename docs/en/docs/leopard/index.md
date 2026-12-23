@@ -5,7 +5,7 @@ hide:
 
 # Billing Center
 
-The Billing Center is the unified expense management entry point on the d.run platform, providing functions such as transaction records, order management, bill queries, vouchers, quota management, and referral activities. You can review consumption details, manage bills and vouchers, and exercise fine-grained control over sub-accounts' fund usage.
+The Billing Center is the expense management module of d.run, providing functions such as transaction records, order management, bill queries, vouchers, quota management, and referral activities. You can review consumption details, manage bills and vouchers, and exercise fine-grained control over sub-accounts' fund usage.
 
 <div class="grid cards" markdown>
 

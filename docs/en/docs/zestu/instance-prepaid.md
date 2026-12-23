@@ -1,7 +1,7 @@
 # Annual & Monthly Container Instances
 
-Annual and monthly container instances are a prepaid subscription model for computing resources, designed to provide a cost-effective solution for users who need long-term, reliable GPU power.  
-With this billing method, you pay upfront and enjoy lower rates compared to pay-as-you-go, while guaranteeing that the GPU resources you need are always available.
+Annual and monthly container instances are a prepaid subscription model for computing resources, suitable for scenarios that require long-term, reliable GPU power.  
+With this billing method, resources are reserved by period so the required GPU capacity stays available; actual prices and discounts are set by the operator of your deployment environment.
 
 This model is ideal for:
 
@@ -11,17 +11,17 @@ This model is ideal for:
 - **Guaranteed resources**: Ensure that key workloads always have the GPU capacity they need, avoiding downtime due to resource shortages.
 
 Unlike pay-as-you-go instances, annual and monthly instances retain GPU resources even when powered off. You can restart them instantly without waiting for allocation.  
-Plus, d.run offers flexible auto-renewal and management features to help you optimize both cost and resource usage.
+Plus, Compute Cloud offers flexible auto-renewal and management features to help you optimize both cost and resource usage.
 
 ## Prerequisites
 
-- A [d.run account](../index.md).  
-- An account balance that covers the total cost of your chosen subscription.  
+- A signed-in [Compute Cloud](../index.md) account (the entry address depends on your deployment environment).  
+- An account balance or available quota that covers your chosen subscription.  
 - A clear understanding of your GPU resource and configuration needs.
 
 ## How to Subscribe
 
-1. Log in to d.run and go to **Compute Cloud**. By default, you’ll land in the **Compute Marketplace**, where **Annual/Monthly** billing is available.  
+1. Sign in to Compute Cloud. By default, you’ll land in the **Compute Marketplace**, where **Annual/Monthly** billing is available.  
    Choose the GPU type you need and click **Buy Now**; or switch to **Container Instances** and click **Create**.
 
 
@@ -70,6 +70,8 @@ You can release an instance early, and the system will automatically calculate y
 - **Service Fee**: Early refunds incur a small fee.  
 - **Refund Method**: Returned automatically to your account wallet.
 
+Specific refund rules and fee ratios are configured by the operator of your deployment environment.
+
 
 ### Shutdown & Resource Guarantee
 
@@ -117,4 +119,4 @@ For instances set to **Auto-renew (Annual/Monthly)**, the platform ensures unint
     - Shutdown does not stop billing but keeps resources reserved for instant restart.  
     - Early release refunds are proportional to remaining time minus a small service fee.
 
-For assistance, contact our support hotline: **400-002-6898**
+For assistance, contact the operator of your deployment environment.

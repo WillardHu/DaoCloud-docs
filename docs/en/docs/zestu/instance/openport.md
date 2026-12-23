@@ -5,13 +5,13 @@ hide:
 
 # Access Management
 
-Access Management on the d.run platform enables users to expose services to the public internet. It allows exposing any container port externally—except for reserved ports: **22/5555/6666/10001/10002**.
+Access Management in Compute Cloud enables users to expose services to the public internet. It allows exposing any container port externally—except for reserved ports: **22/5555/6666/10001/10002**.
 
 This guide uses **nginx** as an example to demonstrate how to open a port using the container instance's access management feature. The generated external access URL can be used by anyone to access the service.
 
 ## Prerequisites
 
-- Logged in to your [d.run account](../../index.md)
+- Signed in to [Compute Cloud](../../index.md)
 - A container instance has already been [created via Compute Cloud](../instance.md), and its status is **Running**
 
 ## Steps
