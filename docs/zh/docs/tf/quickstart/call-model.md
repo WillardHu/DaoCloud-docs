@@ -33,7 +33,7 @@
 
 ## 通过 API 调用模型
 
-使用 OpenAI 兼容接口调用，以 Python 为例：
+使用 OpenAI 兼容接口调用，请使用所在部署环境提供的 API 地址和凭据。以 Python 为例：
 
 === "模型服务 by Token（共享资源，按 Token 计费）"
 
@@ -41,7 +41,7 @@
     import openai
 
     openai.api_key = "your-api-key" # 替换为您的 API Key
-    openai.api_base = "https://chat.d.run"
+    openai.api_base = "https://<shared-endpoint>"
 
     response = openai.Completion.create(
       model="public/deepseek-r1",
@@ -57,7 +57,7 @@
     import openai
 
     openai.api_key = "your-api-key" # 替换为您的 API Key
-    openai.api_base = "https://sh-02.d.run" # 替换为您的模型服务所在的区域
+    openai.api_base = "https://<region-endpoint>" # 替换为模型实例所在区域的地址
 
     response = openai.Completion.create(
       model="u-1100a15812cc/qwen2", # 替换为您的模型服务访问名称

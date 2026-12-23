@@ -302,7 +302,7 @@ docker compose logs
 实际地址请参考平台提供的 **我的镜像** 中仓库信息。
 
 ```bash
-REGISTRY_URL="harbor.d.run"
+REGISTRY_URL="<your-registry-host>"
 
 # 拉取镜像
 docker pull ${REGISTRY_URL}/my-namespace/my-app:latest
@@ -321,7 +321,7 @@ docker push ${REGISTRY_URL}/my-namespace/my-app:latest
 
 ```bash
 # 登录到算力管理平台镜像仓库
-docker login registry.d.run -u your-username
+docker login "<your-registry-host>" -u your-username
 
 # 输入密码
 Password: your-password

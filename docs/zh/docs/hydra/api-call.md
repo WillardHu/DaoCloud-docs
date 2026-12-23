@@ -26,12 +26,12 @@ Hydra 提供了两种大模型的托管方式，您可以根据自己的需求�
 
 ## 模型 Endpoint
 
-模型 Endpoint 是一个可供用户访问的 URL 或 API 地址，用于发送请求以调用模型进行推理。
+模型 Endpoint 是一个可供用户访问的 URL 或 API 地址，用于发送请求以调用模型进行推理。请使用所在部署环境提供的 API 地址和凭据。
 
-| 调用方式      | Endpoint            |
-| ------------- | ------------------- |
-| 模型服务 by Token | `chat.d.run`        |
-| 模型服务      | `<region>.d.run` |
+| 调用方式      | Endpoint |
+| ------------- | -------- |
+| 模型服务 by Token | 部署环境提供的共享模型服务地址，如 `https://<shared-endpoint>` |
+| 模型服务      | 模型实例所在区域的地址，可在模型实例详情中查看，如 `https://<region-endpoint>` |
 
 ## API 调用示例
 
@@ -40,7 +40,7 @@ Hydra 提供了两种大模型的托管方式，您可以根据自己的需求�
 要使用 模型服务 by Token 调用模型，请按照以下步骤操作：
 
 1. **获取 API Key**：登录用户控制台，[创建一个新的 API Key](./apikey.md)
-2. **设置 Endpoint**：将 SDK 的 endpoint 替换为 `chat.d.run`
+2. **设置 Endpoint**：将 SDK 的 endpoint 替换为部署环境提供的共享模型服务地址（如 `https://<shared-endpoint>`）
 3. **调用模型**：使用官方的模型名称和新的 API Key 进行调用
 
 **示例代码 (Python)**：
@@ -49,7 +49,7 @@ Hydra 提供了两种大模型的托管方式，您可以根据自己的需求�
 import openai
 
 openai.api_key = "your-api-key" # 替换为您的 API Key
-openai.api_base = "https://chat.d.run"
+openai.api_base = "https://<shared-endpoint>"
 
 response = openai.Completion.create(
   model="public/deepseek-r1",
@@ -65,7 +65,7 @@ print(response.choices[0].text)
 
 1. **部署模型实例**：在指定的区域部署模型实例，例如 `sh-02`
 2. **获取 API Key**：登录用户控制台，创建一个新的 API Key
-3. **设置 Endpoint**：将 SDK 的 endpoint 替换为 `<region>.d.run`，例如 `sh-02.d.run`
+3. **设置 Endpoint**：将 SDK 的 endpoint 替换为模型实例所在区域的地址（如 `https://<region-endpoint>`）
 4. **调用模型**：使用官方的模型名称和新的 API Key 进行调用
 
 **示例代码 (Python)**：
@@ -74,7 +74,7 @@ print(response.choices[0].text)
 import openai
 
 openai.api_key = "your-api-key" # 替换为您的 API Key
-openai.api_base = "https://sh-02.d.run" # 替换为您的模型服务所在的区域
+openai.api_base = "https://<region-endpoint>" # 替换为模型实例所在区域的地址
 
 response = openai.Completion.create(
   model="u-1100a15812cc/qwen2", # 替换为您的模型服务访问名称

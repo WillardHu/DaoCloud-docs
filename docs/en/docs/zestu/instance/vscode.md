@@ -47,7 +47,7 @@ On Compute Cloud, you can either use the cloud-based version of VSCode or connec
 
     ![terminal11](../images/terminal11.png)
 
-4. For example, use the command: `ssh root@sh-01.d.run -p 30817`, then press **Enter**.
+4. For example, use the command: `ssh root@<instance-address> -p 30817`, then press **Enter**.
 
     ![terminal14](../images/terminal14.png)
 

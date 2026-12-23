@@ -19,7 +19,7 @@ The OpenAI configuration addresses below have been checked against Lobe Chat v1.
 # Replace the API Key with your own and set the API Host for your service type
 docker run -d -p 3210:3210 \
     -e OPENAI_API_KEY=sk-xxxx \
-    -e OPENAI_PROXY_URL=https://chat.d.run/v1 \
+    -e OPENAI_PROXY_URL="https://<shared-endpoint>/v1" \
     -e ENABLED_OLLAMA=0 \
     -e ACCESS_CODE=drun \
     --name lobe-chat \
@@ -37,8 +37,8 @@ Add your API Key and API Host obtained from Hydra.
 * **API Key:** Enter your API Key
 * **API Host:**
 
-    * For MaaS, use `https://chat.d.run/v1`
-    * For independently deployed model services, check model instance details, usually `https://<region>.d.run/v1`
+    * For MaaS, use the address provided by your deployment environment, e.g. `https://<shared-endpoint>/v1`
+    * For independently deployed model services, check model instance details, usually `https://<region-endpoint>/v1`
 
 * Configure custom model, e.g., `public/deepseek-r1`
 

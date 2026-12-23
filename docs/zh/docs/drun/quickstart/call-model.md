@@ -43,13 +43,14 @@ hide:
 
 ## 通过 API 调用
 
-d.run AI 操作系统提供 OpenAI 兼容接口。调用自己部署的模型服务时，Endpoint 为模型服务所在区域地址（如 `sh-02.d.run`）；
-调用 by Token 共享模型服务时，Endpoint 为 `chat.d.run`。
+d.run AI 操作系统提供 OpenAI 兼容接口。请使用所在部署环境提供的 API 地址和凭据。
+调用自己部署的模型服务时，Endpoint 为模型实例所在区域的地址（如 `https://<region-endpoint>`）；
+调用 by Token 共享模型服务时，Endpoint 为共享模型服务地址（如 `https://<shared-endpoint>`）。
 
 使用 curl 验证：
 
 ```bash
-curl 'https://sh-02.d.run/v1/chat/completions' \
+curl 'https://<region-endpoint>/v1/chat/completions' \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer $API_KEY" \
   -d '{
@@ -65,7 +66,7 @@ curl 'https://sh-02.d.run/v1/chat/completions' \
 import openai
 
 openai.api_key = "your-api-key"          # 替换为您的 API Key
-openai.api_base = "https://sh-02.d.run"  # 替换为模型服务所在区域
+openai.api_base = "https://<region-endpoint>"  # 替换为模型实例所在区域的地址
 
 response = openai.Completion.create(
   model="u-1100a15812cc/qwen2",          # 替换为您的模型服务访问名称

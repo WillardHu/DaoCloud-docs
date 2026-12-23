@@ -24,12 +24,12 @@ Authorization: Bearer {API_KEY}
 
 ## API Call Example
 
-- Endpoint: The POST request URL is `https://<region>.d.run/v1/chat/completions`.
+- Endpoint: The POST request URL is `https://<region-endpoint>/v1/chat/completions`. Use the API address and credentials provided by your deployment environment.
 
 ### Example Request: Call the API with curl
 
 ```shell
-curl 'https://sh-02.d.run/v1/chat/completions' \
+curl 'https://<region-endpoint>/v1/chat/completions' \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <Your API Key here>" \
   -d '{
@@ -87,7 +87,7 @@ Response field descriptions:
 from openai import OpenAI
 
 client = OpenAI(
-    base_url="https://sh-02.d.run/v1/",
+    base_url="https://<region-endpoint>/v1/",
     api_key="<Your API Key here>"
 )
 
@@ -110,7 +110,7 @@ print(response.choices[0].message.content)
 const OpenAI = require('openai');
 
 const openai = new OpenAI({
-  baseURL: 'https://sh-02.d.run/v1',
+  baseURL: 'https://<region-endpoint>/v1',
   apiKey: '<Your API Key here>',
 });
 

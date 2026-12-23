@@ -35,10 +35,10 @@
 
 如果 ChatBot 的 URL 发生变化，可以参考
 [PR #5969](https://github.com/DaoCloud/DaoCloud-docs/pull/5969)，
-在中英文目录的 main.html 中，增加以下 script 代码段：
+在中英文目录的 main.html 中，增加以下 script 代码段，域名与 token 以 ChatBot 后台实际提供的 URL 为准：
 
 ```html title="example"
-<script src="https://console.d.run/drun-copilot/chatbot-sdk.umd.js?ws=302&token=ZjgxNzgwNTktMmZjNS00NTZhLWI0YTItNzYyMzQ4MDE1MzFh"></script>
+<script src="https://<your-console-domain>/drun-copilot/chatbot-sdk.umd.js?ws=302&token=<your-token>"></script>
 ```
 
 有关这个 URL，参阅下图：

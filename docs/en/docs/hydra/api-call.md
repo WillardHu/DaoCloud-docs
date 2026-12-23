@@ -26,12 +26,12 @@ Hydra offers two ways to host large models. You can choose either based on your 
 
 ## Model Endpoint
 
-A model endpoint is a URL or API address through which users can send requests to perform inference with the model.
+A model endpoint is a URL or API address through which users can send requests to perform inference with the model. Use the API address and credentials provided by your deployment environment.
 
-| Invocation Type   | Endpoint         |
-| ----------------- | ---------------- |
-| MaaS by Token     | `chat.d.run`     |
-| Model Service     | `<region>.d.run` |
+| Invocation Type   | Endpoint |
+| ----------------- | -------- |
+| MaaS by Token     | Shared model service address provided by your deployment environment, e.g. `https://<shared-endpoint>` |
+| Model Service     | Region address of the model instance, shown in the instance details, e.g. `https://<region-endpoint>` |
 
 ## API Invocation Examples
 
@@ -40,7 +40,7 @@ A model endpoint is a URL or API address through which users can send requests t
 To invoke a model using MaaS by Token:
 
 1. **Get an API Key**: Log in to the user console and [create a new API Key](./apikey.md).
-2. **Set the Endpoint**: Set your SDK endpoint to `chat.d.run`.
+2. **Set the Endpoint**: Set your SDK endpoint to the shared model service address provided by your deployment environment (e.g. `https://<shared-endpoint>`).
 3. **Call the Model**: Use the official model name and your API Key.
 
 **Sample Code (Python)**:
@@ -49,7 +49,7 @@ To invoke a model using MaaS by Token:
 import openai
 
 openai.api_key = "your-api-key"  # Replace with your actual API Key
-openai.api_base = "https://chat.d.run"
+openai.api_base = "https://<shared-endpoint>"
 
 response = openai.Completion.create(
   model="public/deepseek-r1",
@@ -65,7 +65,7 @@ To invoke a self-deployed model instance:
 
 1. **Deploy a Model Instance**: Deploy a model in a designated region, such as `sh-02`.
 2. **Get an API Key**: Log in to the user console and create a new API Key.
-3. **Set the Endpoint**: Replace the SDK endpoint with `<region>.d.run`, e.g., `sh-02.d.run`.
+3. **Set the Endpoint**: Replace the SDK endpoint with the region address of your model instance (e.g. `https://<region-endpoint>`).
 4. **Call the Model**: Use the official model name and your API Key.
 
 **Sample Code (Python)**:
@@ -74,7 +74,7 @@ To invoke a self-deployed model instance:
 import openai
 
 openai.api_key = "your-api-key"  # Replace with your actual API Key
-openai.api_base = "https://sh-02.d.run"  # Replace with your model region
+openai.api_base = "https://<region-endpoint>"  # Replace with the region address of your model instance
 
 response = openai.Completion.create(
   model="u-1100a15812cc/qwen2",  # Replace with your deployed model name

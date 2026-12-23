@@ -305,7 +305,7 @@ The following is an example of how to view the registry address.
 For the actual address, refer to the registry information provided under **My Images** on the platform.
 
 ```bash
-REGISTRY_URL="harbor.d.run"
+REGISTRY_URL="<your-registry-host>"
 
 # Pull an image
 docker pull ${REGISTRY_URL}/my-namespace/my-app:latest
@@ -324,7 +324,7 @@ Configure authentication manually:
 
 ```bash
 # Log in to the Compute Cloud image registry
-docker login registry.d.run -u your-username
+docker login "<your-registry-host>" -u your-username
 
 # Enter the password
 Password: your-password

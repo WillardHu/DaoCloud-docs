@@ -20,7 +20,7 @@ Lobe Chat 提供了多种部署安装方式。
 # 将 API Key 替换为您的 API Key，API Host 根据服务类型设置
 docker run -d -p 3210:3210 \
     -e OPENAI_API_KEY=sk-xxxx \
-    -e OPENAI_PROXY_URL=https://chat.d.run/v1 \
+    -e OPENAI_PROXY_URL="https://<shared-endpoint>/v1" \
     -e ENABLED_OLLAMA=0 \
     -e ACCESS_CODE=drun \
     --name lobe-chat \
@@ -37,8 +37,8 @@ Lobe Chat 也支持在部署后，用户自行去添加模型服务商配置。
 
 - API Key：输入您的 API Key
 - API Host：
-    - 模型服务输入使用 `https://chat.d.run/v1`
-    - 独立部署的模型服务，查看模型实例详情，一般是 `https://<region>.d.run/v1`
+    - 模型服务输入使用部署环境提供的地址，如 `https://<shared-endpoint>/v1`
+    - 独立部署的模型服务，查看模型实例详情，一般是 `https://<region-endpoint>/v1`
 - 配置自定义模型：如 `public/deepseek-r1`
 
 ## Lobe Chat 使用演示

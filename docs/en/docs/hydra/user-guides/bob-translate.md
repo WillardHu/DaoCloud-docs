@@ -22,8 +22,8 @@ Add your API Key and API Host obtained from Hydra.
 
 - **API Key:** Enter your API Key
 - **API Host:**
-    - For MaaS, use `https://chat.d.run`
-    - For independently deployed model services, check the model instance details, usually `https://<region>.d.run`
+    - For MaaS, use the address provided by your deployment environment, e.g. `https://<shared-endpoint>`
+    - For independently deployed model services, check the model instance details, usually `https://<region-endpoint>`
 - Configure custom model, e.g., `public/deepseek-r1`
 
 <!-- ![Bob Translate](../images/bobtranslate-3.png) -->

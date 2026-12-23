@@ -53,7 +53,7 @@ Authorization: Bearer {API_KEY}
 Example:
 
 ```shell
-curl 'https://sh-02.d.run/v1/chat/completions' \
+curl 'https://<region-endpoint>/v1/chat/completions' \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <API_KEY>" \
   -d '{

@@ -31,7 +31,7 @@ After deploying a model or choosing a platform preset model, you can use the mod
 
 ## Call Models via API
 
-Use the OpenAI-compatible API. Take Python as an example:
+Use the OpenAI-compatible API and the API address and credentials provided by your deployment environment. Take Python as an example:
 
 === "MaaS by Token (shared resources, billed by token)"
 
@@ -39,7 +39,7 @@ Use the OpenAI-compatible API. Take Python as an example:
     import openai
 
     openai.api_key = "your-api-key" # Replace with your API Key
-    openai.api_base = "https://chat.d.run"
+    openai.api_base = "https://<shared-endpoint>"
 
     response = openai.Completion.create(
       model="public/deepseek-r1",
@@ -55,7 +55,7 @@ Use the OpenAI-compatible API. Take Python as an example:
     import openai
 
     openai.api_key = "your-api-key" # Replace with your API Key
-    openai.api_base = "https://sh-02.d.run" # Replace with the region of your model service
+    openai.api_base = "https://<region-endpoint>" # Replace with the region address of your model instance
 
     response = openai.Completion.create(
       model="u-1100a15812cc/qwen2", # Replace with the access name of your model service

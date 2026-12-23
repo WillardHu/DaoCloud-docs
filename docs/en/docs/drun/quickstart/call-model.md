@@ -37,13 +37,14 @@ Once the model service is running, this tutorial helps you verify it through onl
 
 ## Call the model via API
 
-d.run AI Operating System provides an OpenAI-compatible API. To call a model service you deployed, use the endpoint of the region where it runs
-(e.g. `sh-02.d.run`); to call shared models via MaaS by Token, use the endpoint `chat.d.run`.
+d.run AI Operating System provides an OpenAI-compatible API. Use the API address and credentials provided by your deployment environment.
+To call a model service you deployed, use the endpoint of the region where the model instance runs
+(e.g. `https://<region-endpoint>`); to call shared models via MaaS by Token, use the shared model service endpoint `https://<shared-endpoint>`.
 
 Verify with curl:
 
 ```bash
-curl 'https://sh-02.d.run/v1/chat/completions' \
+curl 'https://<region-endpoint>/v1/chat/completions' \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer $API_KEY" \
   -d '{
@@ -59,7 +60,7 @@ Or with Python (OpenAI SDK):
 import openai
 
 openai.api_key = "your-api-key"          # Replace with your API Key
-openai.api_base = "https://sh-02.d.run"  # Replace with the region of your model service
+openai.api_base = "https://<region-endpoint>"  # Replace with the region address of your model instance
 
 response = openai.Completion.create(
   model="u-1100a15812cc/qwen2",          # Replace with the access name of your model service

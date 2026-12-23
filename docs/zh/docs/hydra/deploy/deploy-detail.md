@@ -21,12 +21,12 @@ Authorization: Bearer {API_KEY}
 
 ## 调用 API 示例
 
-- 请求地址：POST 请求地址为 `https://<region>.d.run/v1/chat/completions`
+- 请求地址：POST 请求地址为 `https://<region-endpoint>/v1/chat/completions`，请使用所在部署环境提供的 API 地址和凭据
 
 ### 请求示例：使用 curl 调用 API
 
 ```shell
-curl 'https://sh-02.d.run/v1/chat/completions' \
+curl 'https://<region-endpoint>/v1/chat/completions' \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <Your API Key here>" \
   -d '{
@@ -83,7 +83,7 @@ curl 'https://sh-02.d.run/v1/chat/completions' \
 from openai import OpenAI
 
 client = OpenAI(
-    base_url="https://sh-02.d.run/v1/",
+    base_url="https://<region-endpoint>/v1/",
     api_key="<Your API Key here>"
 )
 
@@ -106,7 +106,7 @@ print(response.choices[0].message.content)
 const OpenAI = require('openai');
 
 const openai = new OpenAI({
-  baseURL: 'https://sh-02.d.run/v1',
+  baseURL: 'https://<region-endpoint>/v1',
   apiKey: '<Your API Key here>',
 });
 

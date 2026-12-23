@@ -28,7 +28,7 @@
 ![Cline](../images/cline-in-vscode-2.png)
 
 - API Provider：选择 OpenAI Compatible
-- Base URL：模型服务 by Token 输入 `https://chat.d.run/v1`
+- Base URL：模型服务 by Token 输入部署环境提供的共享模型服务地址（如 `https://<shared-endpoint>/v1`）
 - API Key：输入您的 API Key
 - Model ID：输入您的 Model ID
 

@@ -26,7 +26,7 @@ Open Cline’s configuration page:
 <!-- ![Cline](../images/cline-in-vscode-2.png) -->
 
 - **API Provider:** Select OpenAI Compatible
-- **Base URL:** For MaaS by Token, enter `https://chat.d.run/v1`
+- **Base URL:** For MaaS by Token, enter the shared model service address provided by your deployment environment (e.g. `https://<shared-endpoint>/v1`)
 - **API Key:** Enter your API Key
 - **Model ID:** Enter your Model ID
     - Obtain it from Hydra’s Model Gallery. An example MaaS model name is `public/deepseek-r1`
