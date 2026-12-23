@@ -57,7 +57,7 @@
   <text x="128" y="268" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1a2330">Model Plaza Management</text>
   <text x="128" y="287" text-anchor="middle" font-size="10.5" fill="#6b7688">Import, create, publish models</text>
   <rect x="226" y="246" width="176" height="54" rx="9" fill="#ffffff" stroke="#c8e6c9"/>
-  <text x="314" y="268" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1a2330">MaaS Model Management</text>
+  <text x="314" y="268" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1a2330">Model Management</text>
   <text x="314" y="287" text-anchor="middle" font-size="10.5" fill="#6b7688">Configure trial environments</text>
   <rect x="412" y="246" width="176" height="54" rx="9" fill="#ffffff" stroke="#c8e6c9"/>
   <text x="500" y="268" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1a2330">Model Serving Management</text>

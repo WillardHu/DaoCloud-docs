@@ -44,7 +44,7 @@
   <text x="66" y="136" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#1a2330">大模型服务平台</text>
   <text x="257.5" y="135" text-anchor="end" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="9" fill="#9aa8bc">hydra</text>
   <text x="66" y="159" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#5c6775">模型广场 · 部署 · 微调 · API Key</text>
-  <text x="66" y="179" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#8a96a8">一站式私有化模型服务</text>
+  <text x="66" y="179" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#8a96a8">私有环境中的模型部署和管理</text>
   <rect x="280.5" y="113" width="213.5" height="84" rx="8" fill="#ffffff" stroke="#bbdefb"/>
   <text x="291.5" y="136" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#1a2330">AI 应用</text>
   <text x="483" y="135" text-anchor="end" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="9" fill="#9aa8bc">dak</text>
@@ -124,5 +124,5 @@
   <text x="786" y="451" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#8a96a8">统一身份、权限与配额</text>
 
   <!-- 页脚说明 -->
-  <text x="500" text-anchor="middle" y="512" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" fill="#8a96a8">模块可按需跨层组合，交付形态支持私有化部署和云端托管等方式。</text>
+  <text x="500" text-anchor="middle" y="512" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" fill="#8a96a8">模块可按需跨层组合，支持私有化部署；云端环境与计费规则由部署方按实际合同确定。</text>
 </svg>

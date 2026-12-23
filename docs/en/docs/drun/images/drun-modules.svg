@@ -44,7 +44,7 @@
   <text x="66" y="136" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#1a2330">LLM Studio</text>
   <text x="257.5" y="135" text-anchor="end" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="9" fill="#9aa8bc">hydra</text>
   <text x="66" y="159" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#5c6775">Model plaza · Deploy · Fine-tune · API</text>
-  <text x="66" y="179" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#8a96a8">One-stop MaaS</text>
+  <text x="66" y="174" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#8a96a8"><tspan x="66">Model deployment and management</tspan><tspan x="66" dy="14">in a private environment</tspan></text>
   <rect x="280.5" y="113" width="213.5" height="84" rx="8" fill="#ffffff" stroke="#bbdefb"/>
   <text x="291.5" y="136" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#1a2330">AI Lab</text>
   <text x="483" y="135" text-anchor="end" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="9" fill="#9aa8bc">baize</text>
@@ -119,5 +119,5 @@
   <text x="742.5" y="451" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#8a96a8">IAM &amp; quotas</text>
 
   <!-- 页脚说明 -->
-  <text x="500" text-anchor="middle" y="512" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" fill="#8a96a8">Modules can be combined across layers; delivery options include private deployment and cloud hosting.</text>
+  <text x="500" text-anchor="middle" y="512" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" fill="#8a96a8">Modules can be combined across layers for private deployment; cloud environments and billing rules are set by the deployment party.</text>
 </svg>
